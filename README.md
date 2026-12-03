@@ -156,10 +156,10 @@ Instead of manually writing SQL queries, users can ask questions and receive mea
 - Expanded analytics and reporting
 - Integration with additional university information systems
 
-## 👨‍💻 Developer
+## 👨‍💻 Developers
 
 **JASH M**
-
+**AGNEY S**
 BCA – Artificial Intelligence & Machine Learning  
 Alliance University, Bengaluru
 
